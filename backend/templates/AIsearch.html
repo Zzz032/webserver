@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/css/search.css">
+    <title>AI Search</title>
+</head>
+<body>
+    <aside class="sidebar">
+        <div class="logo-container">
+            <img src="/images/logo.png" alt="Logo" class="logo">
+            <span class="company-name">Wellaxa</span>
+        </div>
+        <ul class="function-list">
+            <li class="function-item" id="dashboardFunction">Dashboard</li>
+            <li class="function-item" id="searchFunction">Search</li>
+            <li class="function-item active" id="openaiSearchFunction">OpenAI Search</li>
+        </ul>        
+    </aside>
+    <header>
+        <div class="top-right">
+            <span id="userDisplay"></span>
+            <span id="roleDisplay"></span>
+            <button id="logoutButton" onclick="logout()">Logout</button>
+        </div>
+    </header>
+    <main id="AIsearchPage">
+        <h1>AI Search</h1>
+        <form id="AIsearchForm">
+            <label for="query">Query:</label>
+            <input type="text" id="query" name="query">
+            <button type="submit">Search</button>
+        </form>                
+        <div id="AIresults">
+            <table>
+                <thead>
+                    <tr>
+                        <th class="sortable" data-attribute="score">Match?</th>
+                        <th class="sortable" data-attribute="name">Name</th>
+                        <th class="sortable" data-attribute="vendor">Mfr</th>
+                        <th class="sortable" data-attribute="generic_name">Generic</th>
+                        <th class="sortable" data-attribute="strength">Str</th>
+                        <th class="sortable" data-attribute="size">Size</th>
+                        <th class="sortable" data-attribute="form">Form</th>
+                        <th class="sortable" data-attribute="Price">Price</th>
+                        <th class="sortable" data-attribute="inventory">Inv</th>
+                        <th class="sortable" data-attribute="DIN/NPN">Reg.Code</th>
+                        <th class="sortable" data-attribute="status">Status</th>
+                        <th>...</th>
+                    </tr>
+                </thead>
+                <tbody id="openaiResults">
+                    <!-- JavaScript will fill in this part -->
+                </tbody>
+            </table>
+        </div>
+    </main>
+    <script src="/js/AIsearch.js"></script>
+</body>
+</html>

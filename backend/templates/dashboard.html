@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/css/dashboard.css">
+    <title>Dashboard</title>
+</head>
+<body>
+    <aside class="sidebar">
+        <div class="logo-container">
+            <img src="/images/logo.png" alt="Logo" class="logo">
+            <span class="company-name">Wellaxa</span>
+        </div>
+        <ul class="function-list">
+            <li class="function-item active" id="dashboardFunction">Dashboard</li>
+            <li class="function-item" id="searchFunction">Search</li>
+            <li class="function-item" id="AIsearchFunction">AI search</li>
+            <!-- Future functions will be added here -->
+        </ul>
+    </aside>
+    <header>
+        <div class="top-right">
+            <span id="userDisplay"></span>
+            <span id="roleDisplay"></span>
+            <button id="logoutButton" onclick="logout()">Logout</button>
+        </div>
+    </header>
+    <main id="dashboardPage">
+        <h1 id="greeting">Hi, <span id="userName"></span>!</h1>
+        <p id="role"></p>
+        <button id="changePasswordButton">Change Password</button>
+
+        <div id="changePasswordModal" class="modal">
+            <div class="modal-content">
+                <span class="modal-close-button">&times;</span>
+                <form id="changePasswordForm">
+                    <label for="currentPassword">Current Password:</label>
+                    <input type="password" id="currentPassword" name="currentPassword">
+                    
+                    <label for="newPassword">New Password:</label>
+                    <input type="password" id="newPassword" name="newPassword">
+                    
+                    <label for="confirmPassword">Confirm Password:</label>
+                    <input type="password" id="confirmPassword" name="confirmPassword">
+                    
+                    <div class="button-container">
+                        <button type="submit" class="change-button">Change</button>
+                        <button type="button" class="form-close-button">Close</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </main>
+    <script src="/js/dashboard.js"></script>
+</body>
+</html>

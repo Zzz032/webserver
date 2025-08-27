@@ -1,0 +1,206 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    min-width: 320px; /* Set the minimum width for the entire page */
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    background-color: #333;
+    color: #fff;
+    padding: 1rem;
+    text-align: center;
+    width: 100%;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: flex-end;
+}
+
+header .top-right {
+    display: flex;
+    align-items: center;
+}
+
+header #logoutButton {
+    margin-left: 20px;
+}
+
+.sidebar {
+    width: 200px;
+    background-color: #333;
+    color: white;
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100%;
+    padding-top: 60px; /* Adjusted to fit under the header */
+    overflow-y: auto;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.sidebar .logo-container {
+    width: 100%;
+    padding: 1rem;
+    display: flex;
+    align-items: center;
+    background-color: #333;
+    position: absolute;
+    top: 0;
+    left: 0;
+    box-sizing: border-box;
+}
+
+.sidebar .logo {
+    height: 40px;
+    margin-right: 10px;
+}
+
+.sidebar .company-name {
+    font-size: 1.2em;
+    font-weight: bold;
+}
+
+.function-list {
+    list-style: none;
+    padding: 0;
+    margin: 60px 0 0 0; /* Adjusted for the logo */
+    width: 100%;
+}
+
+.function-item {
+    padding: 15px 20px;
+    cursor: pointer;
+    width: 100%;
+    text-align: center;
+    transition: background-color 0.3s, color 0.3s; /* Smooth transition */
+}
+
+.function-item:hover, .function-item.active {
+    background-color: #575757;
+    color: #fff;
+    font-weight: bold;
+}
+
+.function-item:hover {
+    background-color: #444; /* Darker background on hover */
+    color: #ff0; /* Change text color to yellow on hover */
+}
+
+main {
+    margin-left: 200px; /* Same as sidebar width */
+    padding: 2rem;
+    flex: 1;
+    box-sizing: border-box;
+    min-width: 320px; /* Set the minimum width for the main content */
+    margin-top: 60px; /* Adjusted to fit under the header */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#dashboardPage h1 {
+    font-size: 2em;
+    color: #333;
+}
+
+#dashboardPage p {
+    font-size: 1.2em;
+    color: #555;
+}
+
+#changePasswordButton {
+    padding: 0.5rem 1rem;
+    background-color: #333;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+}
+
+#changePasswordButton:hover {
+    background-color: #555;
+}
+
+.modal {
+    display: none; /* Hidden by default */
+    position: fixed;
+    z-index: 1; /* Sit on top */
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto; /* Enable scroll if needed */
+    background-color: rgb(0,0,0); /* Fallback color */
+    background-color: rgba(0,0,0,0.4); /* Black w/ opacity */
+    padding-top: 60px;
+}
+
+.modal-content {
+    background-color: #fefefe;
+    margin: 5% auto; /* 15% from the top and centered */
+    padding: 20px;
+    border: 1px solid #888;
+    width: 80%; /* Could be more or less, depending on screen size */
+    max-width: 500px;
+    box-sizing: border-box;
+}
+
+.modal-close-button {
+    color: #aaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.modal-close-button:hover,
+.modal-close-button:focus {
+    color: black;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.button-container {
+    display: flex;
+    justify-content: space-between;
+}
+
+.form-close-button {
+    padding: 0.5rem 1rem;
+    background-color: #333;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+}
+
+.form-close-button:hover {
+    background-color: #555;
+}
+
+form label {
+    display: block;
+    margin-bottom: 0.5rem;
+}
+
+form input {
+    width: 100%;
+    padding: 0.5rem;
+    margin-bottom: 1rem;
+    box-sizing: border-box;
+}
+
+form button {
+    padding: 0.5rem 1rem;
+    background-color: #333;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+}
+
+form button:hover {
+    background-color: #555;
+}

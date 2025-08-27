@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/css/login-signup.css">
+    <title>Login and Signup</title>
+</head>
+<body>
+    <header>
+        <nav>
+            <img src="/images/logo.png" alt="Logo" class="logo">
+            <h1 id="form-title">Login</h1>
+        </nav>
+    </header>
+    <main>
+        <!-- Login Form -->
+        <form id="loginForm">
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password" required>
+            <div class="button-container">
+                <button type="submit" class="left-button">Login</button>
+                <button type="button" class="right-button" id="switchToSignup">Signup</button>
+            </div>
+        </form>
+        
+        <!-- Signup Form -->
+        <form id="signupForm" style="display: none;">
+            <label for="signupFirstname">First Name:</label>
+            <input type="text" id="signupFirstname" name="firstname" required>
+            <label for="signupLastname">Last Name:</label>
+            <input type="text" id="signupLastname" name="lastname" required>
+            <label for="signupEmail">Email:</label>
+            <input type="email" id="signupEmail" name="email" required>
+            <label for="signupPassword">Password:</label>
+            <input type="password" id="signupPassword" name="password" required>
+            <label for="confirmPassword">Confirm Password:</label>
+            <input type="password" id="confirmPassword" name="confirmPassword" required>
+            <label for="signupAccessKey">Admin Access Key:</label>
+            <input type="text" id="signupAccessKey" name="accessKey" required>
+            <label for="signupRole">Role:</label>
+            <select id="signupRole" name="role" required>
+                <option value="Customer">Customer</option>
+                <option value="Supplier">Supplier</option>
+                <option value="Agent">Agent</option>
+            </select>
+            <div class="button-container">
+                <button type="submit" class="left-button">Signup</button>
+                <button type="button" class="right-button" id="switchToLogin">Back to Login</button>
+            </div>
+        </form>
+    </main>
+    <script src="/js/login-signup.js"></script>
+</body>
+</html>

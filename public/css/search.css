@@ -1,0 +1,227 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    min-width: 320px; /* Set the minimum width for the entire page */
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    background-color: #333;
+    color: #fff;
+    padding: 1rem;
+    text-align: center;
+    width: 100%;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: flex-end;
+}
+
+header .top-right {
+    display: flex;
+    align-items: center;
+}
+
+header #logoutButton {
+    margin-left: 20px;
+}
+
+.sidebar {
+    width: 200px;
+    background-color: #333;
+    color: white;
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100%;
+    padding-top: 60px; /* Adjusted to fit under the header */
+    overflow-y: auto;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.sidebar .logo-container {
+    width: 100%;
+    padding: 1rem;
+    display: flex;
+    align-items: center;
+    background-color: #333;
+    position: absolute;
+    top: 0;
+    left: 0;
+    box-sizing: border-box;
+}
+
+.sidebar .logo {
+    height: 40px;
+    margin-right: 10px;
+}
+
+.sidebar .company-name {
+    font-size: 1.2em;
+    font-weight: bold;
+}
+
+.function-list {
+    list-style: none;
+    padding: 0;
+    margin: 60px 0 0 0; /* Adjusted for the logo */
+    width: 100%;
+}
+
+.function-item {
+    padding: 15px 20px;
+    cursor: pointer;
+    width: 100%;
+    text-align: center;
+    transition: background-color 0.3s, color 0.3s; /* Smooth transition */
+}
+
+.function-item:hover, .function-item.active {
+    background-color: #575757;
+    color: #fff;
+    font-weight: bold;
+}
+.function-item:hover {
+    background-color: #444; /* Darker background on hover */
+    color: #ff0; /* Change text color to yellow on hover */
+}
+
+main {
+    margin-left: 200px; /* Same as sidebar width */
+    padding: 2rem;
+    flex: 1;
+    box-sizing: border-box;
+    min-width: 320px; /* Set the minimum width for the main content */
+    margin-top: 60px; /* Adjusted to fit under the header */
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    width: 100%; /* Make the form take full width */
+    max-width: 1000px; /* Optionally set a max-width for larger screens */
+    padding: 2rem;
+    border: 1px solid #ccc;
+    background-color: #fff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    margin-bottom: 2rem;
+    box-sizing: border-box; /* Ensure padding is included in width */
+}
+
+form label {
+    margin-bottom: 0.5rem;
+}
+
+form input, form select {
+    margin-bottom: 1rem;
+    padding: 0.5rem;
+    border: 1px solid #ccc;
+    width: 100%; /* Make inputs take full width */
+    box-sizing: border-box; /* Ensure padding is included in width */
+}
+
+form .button-container {
+    display: flex;
+    justify-content: space-between;
+}
+
+form button {
+    padding: 0.5rem;
+    background-color: #333;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    width: 45%;
+}
+
+form button:hover {
+    background-color: #555;
+}
+
+.left-button {
+    align-self: flex-start;
+}
+
+.right-button {
+    align-self: flex-end;
+}
+
+#results {
+    width: 100%; /* Make the results take full width */
+    max-width: 1900px; /* Optionally set a max-width for larger screens */
+    margin-bottom: 2rem;
+    min-width: 320px; /* Set the minimum width for the results */
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: left;
+}
+
+th {
+    background-color: #f2f2f2;
+}
+
+.tooltip {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 150px; /* Adjust based on your preference */
+    cursor: pointer;
+    position: relative;
+}
+
+.tooltip:hover {
+    overflow: visible; 
+    white-space: normal; 
+}
+
+.more-info {
+    padding: 5px 10px;
+    background-color: #333;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+}
+
+.more-info:hover {
+    background-color: #555;
+}
+
+.details-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); /* Ensure 3-4 items per line */
+    gap: 10px;
+}
+
+.details-grid div {
+    background-color: #f9f9f9;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+.suggestion {
+    color: red;
+    cursor: pointer;
+}
+
+.sortable {
+    cursor: pointer;
+    text-decoration: underline;
+}
+
+.sortable:hover {
+    color: blue;
+}

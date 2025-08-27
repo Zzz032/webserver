@@ -1,0 +1,96 @@
+/* login-signup.css */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+}
+
+header {
+    background-color: #333;
+    color: #fff;
+    padding: 1rem;
+    text-align: center;
+}
+
+header nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header nav .logo {
+    height: 40px; /* Adjust the height as needed */
+}
+
+header nav h1 {
+    flex-grow: 1;
+    text-align: center;
+    margin: 0;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 2rem;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    width: 300px;
+    padding: 2rem;
+    border: 1px solid #ccc;
+    background-color: #fff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    margin-bottom: 2rem;
+}
+
+form label {
+    margin-bottom: 0.5rem;
+}
+
+form input, form select {
+    margin-bottom: 1rem;
+    padding: 0.5rem;
+    border: 1px solid #ccc;
+    width: 100%;
+}
+
+form .horizontal-group {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+form .horizontal-group label, form .horizontal-group input, form .horizontal-group select {
+    margin-bottom: 1rem;
+    width: 48%;
+}
+
+form .button-container {
+    display: flex;
+    justify-content: space-between;
+}
+
+form button {
+    padding: 0.5rem;
+    background-color: #333;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    width: 45%;
+}
+
+form button:hover {
+    background-color: #555;
+}
+
+.left-button {
+    align-self: flex-start;
+}
+
+.right-button {
+    align-self: flex-end;
+}
